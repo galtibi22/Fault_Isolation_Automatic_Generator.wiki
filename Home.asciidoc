@@ -1,0 +1,4 @@
+Welcome to the Fault_Isolation_Automatic_Generator wiki!
+
+Fault_Isolation_Automatic_Generator project is a final project in the software engineering degree at "Afeka Tel Aviv Academic College Ff Engineering. The project will deal with converting various types of FI documents into a common structure. The data from the common structure will export into XML and HTML pages without lose any data from the FI documents.The FI documents can contain tables, drawings, or free text and can be PDF, word or Image formats. 
+
